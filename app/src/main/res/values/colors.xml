@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cyan_primary">#FF00E5FF</color>
+    <color name="cyan_dark">#FF00B8D4</color>
+    <color name="surface_dark">#FF121212</color>
+    <color name="error">#FFB00020</color>
+    <color name="success">#FF00C853</color>
+</resources>
